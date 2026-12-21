@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2つ目の記事タイトル | 藍沢ことはのホームページ</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <header>
+    <h1>藍沢ことはのホームページ</h1>
+    <nav>
+      <ul>
+        <li><a href="../index.html">ホーム</a></li>
+        <li><a href="../profile.html">プロフィール</a></li>
+        <li><a href="../blog.html">ブログ</a></li>
+        <li><a href="../contact.html">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article class="post-detail">
+      <div class="post-header">
+        <time datetime="2026-12-21">2026年12月21日</time>
+        <h2>初めての投稿</h2>
+      </div>
+
+      <figure class="post-figure">
+        <img src="../images/post1.jpg" alt="記事のメイン写真">
+        <figcaption>「pixabay」には、たくさんの無料画像があるよ</figcaption>
+      </figure>
+
+      <div class="post-content">
+        <p>個人ブログを作ってみました。これから記事を増やしていく予定です。</p>
+        <p>日々考えていることや、出来事などを中心に、不定期で更新していきます。</p>
+        <p>気になったタイトルの記事があった時には、ぜひ目を通してみてください。</p>
+      </div>
+
+      <!-- 前後の記事へのナビゲーション -->
+      <nav class="post-nav" aria-label="前後の記事">
+        <a href="post-1.html" class="post-nav-prev">&larr; これが最古の記事です</a>
+        <a href="../blog.html" class="post-nav-back">一覧へ戻る</a>
+        <a href="post-2.html" class="post-nav-next">シンプルに自分のやってみたいことをやってみる &rarr;</a>
+      </nav>
+    </article>
+  </main>
+
+  <footer>
+    <p><small>&copy; 2026 藍沢ことはのホームページ</small></p>
+  </footer>
+
+</body>
+</html>
